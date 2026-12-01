@@ -1,69 +1,62 @@
-<!--
-**vijaybheda/vijaybheda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vijay Bheda 👋🏻
 
-Here are some ideas to get you started:
+**Senior Software Engineer** — Flutter & native mobile · Gandhinagar, Gujarat, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/portfolio-vijaybheda.github.io-0d0d0d?style=flat&labelColor=B5FF66&color=0d0d0d)](https://vijaybheda.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-vijaybheda-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vijaybheda)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%40vijay__bheda-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/vijay_bheda)
+[![Calendly](https://img.shields.io/badge/Calendly-Book%20a%20call-006BFF?style=flat&logo=calendly&logoColor=white)](https://calendly.com/vijaybheda)
+[![CV](https://img.shields.io/badge/CV-PDF-111111?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1m61kLuEY6p8x8-67LCK29c6NgX-5Nfh4/view?usp=sharing)
 
-# Hi there 🤝🏻
+I build production Flutter and native mobile apps — **7+ years**, **35+ shipped applications**, and products that reach **100k+ daily users**. Strongest where the product touches real hardware: **BLE, NFC, thermal printers, and industrial scanners** via MethodChannel / EventChannel when no SDK exists.
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vijaybheda/)](https://www.linkedin.com/in/vijaybheda/)
+Graduate of **Marwadi University**. I still enjoy mentoring people who are just getting started in mobile — and shipping ideas that solve real-life problems.
 
-I am a Flutter App Developer, graduated from Marwadi University and currently live in Gandhinagar, Gujarat. I am a passionate who is always willing to learn and to work through the use of technologies. I really love the power that technology has in solving real-life problems. 
+## Highlights
 
-##### I also usually learn and guide people who are just starting out in the programming world. I am currently working as Flutter App Developer for Android and iOS Mobile App's. 
+- Led **4 Flutter developers**; multi-flavour **CI/CD** and **~30% faster load** on a 100k+ DAU product  
+- **$87M+** raised across fundraising campaigns; **50k+** daily users on a cross-platform sales platform  
+- **36,000+** company supply-chain compliance network; **40%** better payload transfer via custom compression  
+- **99.5%** real-time socket uptime on multi-brand automotive dispatch from one codebase  
 
+## Currently
 
-### Some personal things about me:
-- 🔭🔨 I’m currently working as Flutter and Android Developer.
+- 🔭 Building and shipping Flutter / native Android & iOS apps end to end  
+- 🌱 Deepening architecture, hardware bridges, payments & subscription systems  
+- 💡 Open to full-time and contract senior mobile roles  
 
-- 🌱🧑‍💻 I’m currently learning Advanced Flutter Development and RxDart.
+## Fun facts
 
-- 💫💡 I am open to work on brilliance ideas.
+- 🖥️📱 I like surfing tech news and shipping ideas that stick.  
+- 🕊️🐈 My agreeable friends — animals and birds.
 
-- 📫📇 You can reach me at my [email](mailto:bhedavijay489@gmail.com).
-
-### Fun facts about me:
-- 🖥️📱 I like to surf the news about technology.
-- 🕊️🐈 My agreeable friend - animals, birds.
-
-## 💻 Tech Stack
+## Stack
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=rest-api&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
+Also day-to-day: **BLoC / VGV**, **RevenueCat**, **Qonversion**, **TrueLayer**, **LettsPay**, **FlutterFlow**, **Fastlane**, **Shorebird**, BLE / NFC bridges.
 
-<!--
- <details>
-<summary>📊 Github Stats</summary>
+## Connect
 
-![Vijay's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vijaybheda&layout=dracula&show_icons=true) 
+- **Portfolio:** https://vijaybheda.github.io/  
+- **Book a call:** https://calendly.com/vijaybheda  
+- **WhatsApp:** [@vijay_bheda](https://wa.me/vijay_bheda)  
+- **LinkedIn:** [vijaybheda](https://linkedin.com/in/vijaybheda)  
 
-</details>
-<p > 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/vijaybheda/count.svg" />
-</p>
-!-->
+Client work is described by **sector and outcomes** only (NDA). Prefer Calendly or WhatsApp — email stays private on the site via **Copy email**.
+
+---
+
+![Vijay's GitHub stats](https://github-readme-stats.vercel.app/api?username=vijaybheda&show_icons=true&theme=transparent&hide_border=true&title_color=B5FF66&icon_color=B5FF66&text_color=8B949E)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vijaybheda&layout=compact&theme=transparent&hide_border=true&title_color=B5FF66&text_color=8B949E)
+
+> "Code is like humor. When you have to explain it, it's bad." — Cory House
