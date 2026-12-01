@@ -8,26 +8,37 @@
 [![Calendly](https://img.shields.io/badge/Calendly-Book%20a%20call-006BFF?style=flat&logo=calendly&logoColor=white)](https://calendly.com/vijaybheda)
 [![CV](https://img.shields.io/badge/CV-PDF-111111?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1m61kLuEY6p8x8-67LCK29c6NgX-5Nfh4/view?usp=sharing)
 
-I build production Flutter and native mobile apps — **7+ years**, **35+ shipped applications**, and products that reach **100k+ daily users**. Strongest where the product touches real hardware: **BLE, NFC, thermal printers, and industrial scanners** via MethodChannel / EventChannel when no SDK exists.
+I build production Flutter and native mobile apps — **7+ years**, **35+ shipped applications**, products at **100k+ DAU**. Strongest where the product hits real hardware: **BLE, NFC, thermal printers, industrial scanners** — MethodChannel / EventChannel when there is no vendor SDK.
 
-Graduate of **Marwadi University**. I still enjoy mentoring people who are just getting started in mobile — and shipping ideas that solve real-life problems.
+Also shipping my own product: **[FocusTide](https://indusapp.store/ciult3zh)** — a local-first Pomodoro timer on Indus Appstore.
+
+Graduate of **Marwadi University**. Still happy mentoring people starting in mobile.
 
 ## Highlights
 
-- Led **4 Flutter developers**; multi-flavour **CI/CD** and **~30% faster load** on a 100k+ DAU product  
-- **$87M+** raised across fundraising campaigns; **50k+** daily users on a cross-platform sales platform  
-- **36,000+** company supply-chain compliance network; **40%** better payload transfer via custom compression  
-- **99.5%** real-time socket uptime on multi-brand automotive dispatch from one codebase  
+- Led **4 Flutter developers** (BOSC Techlabs, Gandhinagar) — multi-flavour **CI/CD**, **~30%** faster load on a 100k+ DAU news product  
+- **$87M+** raised · **50k+** daily users on a cross-platform fundraising app  
+- **36,000+** company supply-chain compliance network · **~40%** better transfer via custom payload compression  
+- **99.5%** Phoenix Socket uptime on **3** white-label roadside apps from one Flutter codebase  
+
+## Experience
+
+| Role | Company | City | When |
+|------|---------|------|------|
+| Senior Software Engineer | [Impero IT Services](https://imperoit.com/) | Ahmedabad, Gujarat | Aug 2025 – Nov 2026 |
+| Senior Software Engineer | [BOSC Techlabs](https://bosctechlabs.com/) | Gandhinagar, Gujarat | Mar 2022 – Jul 2025 |
+| Flutter App Developer | [AppWorld Infotech](https://www.appworldinfotech.com/) | Surat, Gujarat | Apr 2021 – Feb 2022 |
+| Android + Flutter Developer | [Cygnux Softtech](https://cygnux.in/) | Surat, Gujarat | Jul 2019 – Mar 2021 |
 
 ## Currently
 
-- 🔭 Building and shipping Flutter / native Android & iOS apps end to end  
-- 🌱 Deepening architecture, hardware bridges, payments & subscription systems  
+- 🔭 Flutter / native Android & iOS — architecture through store release  
+- 🌱 Hardware bridges, payments & subscriptions (RevenueCat, Qonversion, Stripe, TrueLayer, LettsPay)  
 - 💡 Open to full-time and contract senior mobile roles  
 
 ## Fun facts
 
-- 🖥️📱 I like surfing tech news and shipping ideas that stick.  
+- 🖥️📱 Surfing tech news and shipping ideas that stick.  
 - 🕊️🐈 My agreeable friends — animals and birds.
 
 ## Stack
@@ -40,19 +51,18 @@ Graduate of **Marwadi University**. I still enjoy mentoring people who are just 
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
-Also day-to-day: **BLoC / VGV**, **RevenueCat**, **Qonversion**, **TrueLayer**, **LettsPay**, **FlutterFlow**, **Fastlane**, **Shorebird**, BLE / NFC bridges.
+Day-to-day: **BLoC / VGV**, **FlutterFlow**, **RevenueCat**, **Qonversion**, **TrueLayer**, **LettsPay**, **Fastlane**, **Shorebird**, BLE / NFC / printer bridges.
 
 ## Connect
 
-- **Portfolio:** https://vijaybheda.github.io/  
+- **Portfolio (with app screenshots):** https://vijaybheda.github.io/  
+- **FocusTide:** https://indusapp.store/ciult3zh  
 - **Book a call:** https://calendly.com/vijaybheda  
 - **WhatsApp:** [@vijay_bheda](https://wa.me/vijay_bheda)  
 - **LinkedIn:** [vijaybheda](https://linkedin.com/in/vijaybheda)  
 
-Client work is described by **sector and outcomes** only (NDA). Prefer Calendly or WhatsApp — email stays private on the site via **Copy email**.
+Client work is listed by **sector and outcomes** only (NDA). Prefer Calendly or WhatsApp — email stays behind **Copy email** on the site.
 
 ---
 
