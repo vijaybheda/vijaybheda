@@ -2,7 +2,7 @@
 
 **Senior Software Engineer** — Flutter & native mobile · Gandhinagar, Gujarat, India
 
-[![Portfolio](https://img.shields.io/badge/portfolio-vijaybheda.github.io-0d0d0d?style=flat&labelColor=B5FF66&color=0d0d0d)](https://vijaybheda.github.io/)
+[![Portfolio](https://img.shields.io/badge/portfolio-vijaybheda.is--a.dev-0d0d0d?style=flat&labelColor=B5FF66&color=0d0d0d)](https://vijaybheda.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vijaybheda-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vijaybheda)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%40vijay__bheda-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/vijay_bheda)
 [![Calendly](https://img.shields.io/badge/Calendly-Book%20a%20call-006BFF?style=flat&logo=calendly&logoColor=white)](https://calendly.com/vijaybheda)
@@ -56,7 +56,7 @@ Day-to-day: **BLoC / VGV**, **FlutterFlow**, **RevenueCat**, **Qonversion**, **T
 
 ## Connect
 
-- **Portfolio (with app screenshots):** https://vijaybheda.github.io/  
+- **Portfolio (with app screenshots):** https://vijaybheda.is-a.dev/  
 - **FocusTide:** https://indusapp.store/ciult3zh  
 - **Book a call:** https://calendly.com/vijaybheda  
 - **WhatsApp:** [@vijay_bheda](https://wa.me/vijay_bheda)  
